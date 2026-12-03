@@ -1,6 +1,6 @@
 FROM ghcr.io/janeliascicomp/dask:2026.6.0-py12-ol9
 ARG CELLPOSE_TOOLS_BRANCH=main
-ARG CELLPOSE_TOOLS_COMMIT=a8ab652
+ARG CELLPOSE_TOOLS_COMMIT=d5462bf
 
 LABEL software="cellpose"
 LABEL version="4"
